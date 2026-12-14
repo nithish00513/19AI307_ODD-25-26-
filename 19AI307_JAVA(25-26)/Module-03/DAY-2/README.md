@@ -42,7 +42,7 @@ Create an AreaCalculator class using method overloading to calculate areas of a 
  ```
 /*
 Program to implement a Polymorphism using Java
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
+Developed by: nithish kumar s
 RegisterNumber: 212223230208 
 */
 ```
