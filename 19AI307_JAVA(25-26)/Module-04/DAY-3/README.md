@@ -43,8 +43,8 @@ To demonstrate composition in Java by creating Book objects that exist only with
  ```
 /*
 Program to implement a Composition Concepts in Java
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by:nithish kumar s
+RegisterNumber: 212224230190
 */
 ```
 
