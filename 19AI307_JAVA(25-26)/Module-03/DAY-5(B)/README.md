@@ -38,8 +38,8 @@ To demonstrate using the Boolean wrapper class in conditional logic to determine
  ```
 /*
 Program to implement a Wrapper Class using Java
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by: nithish kumar s
+RegisterNumber: 212224230190
 */
 ```
 
