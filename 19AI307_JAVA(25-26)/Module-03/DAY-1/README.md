@@ -35,7 +35,7 @@ Create a Person superclass and a Student subclass with a marks field, and calcul
  ```
 /*
 Program to implement a Inheritance and Aggregation using Java
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
+Developed by: nithish kumar s
 RegisterNumber: 212223230208
 */
 ```
